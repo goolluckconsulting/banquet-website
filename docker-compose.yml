@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: banquet_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: banquet_user
+      POSTGRES_PASSWORD: banquet_password
+      POSTGRES_DB: banquet_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U banquet_user -d banquet_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

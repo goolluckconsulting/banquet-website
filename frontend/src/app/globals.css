@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Luxury Public Palette: Ivory, Champagne Gold, Charcoal */
+  --color-ivory-50: #fdfcf9;
+  --color-ivory-100: #faf8f4;
+  --color-ivory-200: #f3eee4;
+  --color-ivory-300: #e7dfd0;
+
+  --color-champagne-100: #f7f1e3;
+  --color-champagne-200: #ede0c4;
+  --color-champagne-300: #dec697;
+  --color-champagne-400: #cfa968;
+  --color-champagne-500: #c5a059;
+  --color-champagne-600: #a8823d;
+  --color-champagne-700: #86642c;
+
+  --color-charcoal-700: #3d3a33;
+  --color-charcoal-800: #2a2823;
+  --color-charcoal-900: #1c1b18;
+  --color-charcoal-950: #12110f;
+
+  /* Border Radii */
+  --radius-card: 0.875rem;
+  --radius-control: 0.625rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-soft: 0 1px 3px 0 rgb(15 23 42 / 0.05), 0 1px 2px -1px rgb(15 23 42 / 0.04);
+  --shadow-card: 0 4px 20px -2px rgb(15 23 42 / 0.06);
+  --shadow-luxury: 0 16px 40px -12px rgb(28 27 24 / 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+}
